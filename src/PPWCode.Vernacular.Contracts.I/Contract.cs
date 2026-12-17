@@ -30,10 +30,7 @@ public static class Contract
     [ContractAnnotation("condition: false => halt")]
 #endif
     public static void Requires(
-#if !(NETSTANDARD2_0 || NETFRAMEWORK)
-        [DoesNotReturnIf(false)]
-#endif
-        bool condition,
+        [DoesNotReturnIf(false)] bool condition,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
         [CallerLineNumber] int lineNumber = 0)
@@ -54,10 +51,7 @@ public static class Contract
     [ContractAnnotation("condition: false => halt")]
 #endif
     public static void Ensures(
-#if !(NETSTANDARD2_0 || NETFRAMEWORK)
-        [DoesNotReturnIf(false)]
-#endif
-        bool condition,
+        [DoesNotReturnIf(false)] bool condition,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
         [CallerLineNumber] int lineNumber = 0)
@@ -78,10 +72,7 @@ public static class Contract
     [ContractAnnotation("condition: false => halt")]
 #endif
     public static void Invariant(
-#if NET6_0_OR_GREATER
-        [DoesNotReturnIf(false)]
-#endif
-        bool condition,
+        [DoesNotReturnIf(false)] bool condition,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
         [CallerLineNumber] int lineNumber = 0)
@@ -102,10 +93,7 @@ public static class Contract
     [ContractAnnotation("condition: false => halt")]
 #endif
     public static void Assert(
-#if NET6_0_OR_GREATER
-        [DoesNotReturnIf(false)]
-#endif
-        bool condition,
+        [DoesNotReturnIf(false)] bool condition,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
         [CallerLineNumber] int lineNumber = 0)
@@ -126,10 +114,7 @@ public static class Contract
     [ContractAnnotation("condition: false => halt")]
 #endif
     private static void InternalAssert(
-#if NET6_0_OR_GREATER
-        [DoesNotReturnIf(false)]
-#endif
-        bool condition,
+        [DoesNotReturnIf(false)] bool condition,
         string filePath,
         string memberName,
         int lineNumber)
@@ -152,9 +137,7 @@ public static class Contract
 #if NETSTANDARD2_0 || NET462_OR_GREATER
         [AssertionCondition(AssertionConditionType.IS_TRUE)]
 #endif
-#if NET6_0_OR_GREATER
         [DoesNotReturnIf(false)]
-#endif
         bool condition,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
