@@ -17,6 +17,12 @@
           "Microsoft.NETFramework.ReferenceAssemblies.net462": "1.0.3"
         }
       },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -45,6 +51,12 @@
         "dependencies": {
           "Microsoft.NETFramework.ReferenceAssemblies.net47": "1.0.3"
         }
+      },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -75,6 +87,12 @@
           "Microsoft.NETFramework.ReferenceAssemblies.net471": "1.0.3"
         }
       },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -103,6 +121,12 @@
         "dependencies": {
           "Microsoft.NETFramework.ReferenceAssemblies.net472": "1.0.3"
         }
+      },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -133,6 +157,12 @@
           "Microsoft.NETFramework.ReferenceAssemblies.net48": "1.0.3"
         }
       },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -161,6 +191,12 @@
         "dependencies": {
           "Microsoft.NETFramework.ReferenceAssemblies.net481": "1.0.3"
         }
+      },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -191,6 +227,12 @@
           "Microsoft.NETCore.Platforms": "1.1.0"
         }
       },
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -204,6 +246,12 @@
       }
     },
     "net10.0": {
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -212,6 +260,12 @@
       }
     },
     "net11.0": {
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -220,6 +274,12 @@
       }
     },
     "net6.0": {
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -228,6 +288,12 @@
       }
     },
     "net8.0": {
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
@@ -236,6 +302,12 @@
       }
     },
     "net9.0": {
+      "PolySharp": {
+        "type": "Direct",
+        "requested": "[1.*, )",
+        "resolved": "1.17.1",
+        "contentHash": "Fv7mkMwEqA3vR03wey85rWT7UdJqC5jN2GrkzRondHpAfVTYoKtlh2Aun0ZVMijAo4Ijhi3PT2yWYgg9VC2f9A=="
+      },
       "StyleCop.Analyzers": {
         "type": "Direct",
         "requested": "[1.*, )",
