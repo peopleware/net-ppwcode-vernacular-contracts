@@ -12,10 +12,6 @@
 using System;
 #if NETSTANDARD2_0 || NET462_OR_GREATER
 using System.Runtime.Serialization;
-
-using JetBrains.Annotations;
-#else
-using System.Diagnostics.CodeAnalysis;
 #endif
 
 namespace PPWCode.Vernacular.Contracts.I;
@@ -30,11 +26,6 @@ public class ContractViolation : Exception
     private const string LineNumberKey = nameof(LineNumberKey);
 
     public ContractViolation(
-#if NETSTANDARD2_0 || NET462_OR_GREATER
-        [NotNull]
-#else
-        [DisallowNull]
-#endif
         string message,
         string filePath,
         string memberName,

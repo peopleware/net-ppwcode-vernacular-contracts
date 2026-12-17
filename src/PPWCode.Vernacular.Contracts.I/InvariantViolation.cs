@@ -12,10 +12,6 @@
 #if NETSTANDARD2_0 || NET462_OR_GREATER
 using System;
 using System.Runtime.Serialization;
-
-using JetBrains.Annotations;
-#else
-using System.Diagnostics.CodeAnalysis;
 #endif
 
 namespace PPWCode.Vernacular.Contracts.I;
@@ -26,11 +22,6 @@ namespace PPWCode.Vernacular.Contracts.I;
 public class InvariantViolation : ContractViolation
 {
     public InvariantViolation(
-#if NETSTANDARD2_0 || NET462_OR_GREATER
-        [NotNull]
-#else
-        [DisallowNull]
-#endif
         string message,
         string filePath,
         string memberName,
