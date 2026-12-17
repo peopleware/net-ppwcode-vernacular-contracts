@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout I/next branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: I/next
           fetch-depth: 0
