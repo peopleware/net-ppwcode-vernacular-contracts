@@ -8,6 +8,9 @@
 # vs launch settings
 /src/*/Properties/launchSettings.json
 
+# JetBrains IDEs
+.idea/
+
 # ReSharper
 _ReSharper*/
 *.DotSettings.user
