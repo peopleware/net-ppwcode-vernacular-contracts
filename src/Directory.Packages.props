@@ -51,6 +51,7 @@
     <!-- global package references -->
     <ItemGroup>
         <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.*" />
+        <GlobalPackageReference Include="PolySharp" Version="1.*" />
     </ItemGroup>
 
 </Project>
