@@ -41,3 +41,23 @@ In both cases, the configuration would look like the following:
 ----
 include::example$Directory.Build.props[]
 ----
+
+== Static analysis
+
+The implementation of the contract statements are annotated with attributes to help static analysis: each of the contract statements has a boolean parameter and the statement is annotated to indicate that the statement fails when the condition is false.  Static analysis can use this information to improve the static analysis inside the method that calls the contract statement.
+
+On the .net full framework and .net standard targets, `JetBrains.Annotations` is used to support static analysis in JetBrains Rider and ReSharper tools.  On all target frameworks, Roslyn compiler attributes are used to support the static analysis of the compiler directly.  Note that polyfills (through `PolySharp`) are used on target frameworks that do not directly support these compiler attributes.
+
+This static analysis is helpful because it can be used to remove warnings from the IDE or the compiler.  The following excerpt shows how to fix a nullability compiler warning on a project using _nullable reference types_.
+
+[source,csharp]
+----
+int GetLength(string? value)
+{
+    Contract.Requires(value != null);
+
+    return value.Length;
+}
+----
+
+The method specifies a precondition that the parameter `value` must not be `null`.  With the conditional `CONTRACTS_PRE` enabled, this results in a runtime validation. The precondition also gives the Roslyn compiler metadata that the method fails if the condition is false, this if `value` _does_ contain `null`.
