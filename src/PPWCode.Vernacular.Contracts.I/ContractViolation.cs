@@ -10,15 +10,11 @@
 // limitations under the License.
 
 using System;
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 using System.Runtime.Serialization;
-#endif
 
 namespace PPWCode.Vernacular.Contracts.I;
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 [Serializable]
-#endif
 public class ContractViolation : Exception
 {
     private const string FilePathKey = nameof(FilePathKey);
@@ -37,12 +33,13 @@ public class ContractViolation : Exception
         LineNumber = lineNumber;
     }
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
+#if !NETSTANDARD2_0 && !NET462_OR_GREATER
+    [Obsolete(DiagnosticId = "SYSLIB0051")]
+#endif
     protected ContractViolation(SerializationInfo info, StreamingContext context)
         : base(info, context)
     {
     }
-#endif
 
     public string? FilePath
     {

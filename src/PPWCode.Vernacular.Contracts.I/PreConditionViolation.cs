@@ -9,16 +9,12 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 using System;
 using System.Runtime.Serialization;
-#endif
 
 namespace PPWCode.Vernacular.Contracts.I;
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 [Serializable]
-#endif
 public class PreConditionViolation : ContractViolation
 {
     public PreConditionViolation(
@@ -34,10 +30,11 @@ public class PreConditionViolation : ContractViolation
     {
     }
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
+#if !NETSTANDARD2_0 && !NET462_OR_GREATER
+    [Obsolete(DiagnosticId = "SYSLIB0051")]
+#endif
     protected PreConditionViolation(SerializationInfo info, StreamingContext context)
         : base(info, context)
     {
     }
-#endif
 }
