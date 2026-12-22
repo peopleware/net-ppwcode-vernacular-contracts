@@ -2,9 +2,4 @@
 
     <Import Project="..\common.props"/>
 
-    <PropertyGroup>
-        <!-- Stylecop -->
-        <CodeAnalysisRuleSet>..\Analyzer.ruleset</CodeAnalysisRuleSet>
-    </PropertyGroup>
-
 </Project>

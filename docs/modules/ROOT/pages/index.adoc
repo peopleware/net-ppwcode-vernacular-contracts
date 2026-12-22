@@ -20,7 +20,9 @@ Several of the projects that PeopleWare worked on took a dependency on Microsoft
 
 == Support for .NET Full Framework
 
-The builds for the .NET full framework cannot use the new C# annotations that help the nullability analysis done by the Roslyn compiler.  For this reason, these builds have a dependency on the `JetBrains.Annotations` package.  These annotations are supported by the static analysis done by both JetBrains Rider and ReSharper.
+The builds for the .NET full framework initially did not use the new C# attributes that help the nullability analysis done by the Roslyn compiler.  For this reason, these builds had a dependency on the `JetBrains.Annotations` package.  These annotations are supported by the static analysis done by both JetBrains Rider and ReSharper.
+
+Since version `1.7.0` of package, the .NET full framework builds also support the Roslyn compiler attributes in addition to the `JetBrains.Annotations` attributes.  This is implemented through polyfills from the `PolySharp` package.  This feature does not introduce any extra dependency for the package, and is completely transparant for .NET full framework users.
 
 
 == Support for .NET SDKs

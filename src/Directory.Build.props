@@ -56,8 +56,11 @@ https://peopleware.github.io/net-ppwcode-docs/ppwcode-vernacular-contracts-i/cha
     </ItemGroup>
 
     <PropertyGroup>
-        <!-- Target frameworks -->
-        <TargetFrameworks>netstandard2.0;net6.0;net8.0;net9.0;net10.0;net462;net47;net471;net472;net48;net481</TargetFrameworks>
+        <!-- Target frameworks with helper definitions -->
+        <PpwcodeTargetsFull>net462;net47;net471;net472;net48;net481</PpwcodeTargetsFull>
+        <PpwcodeTargetsModern>net6.0;net8.0;net9.0;net10.0;net11.0</PpwcodeTargetsModern>
+        <PpwcodeTargetsExecutable>$(PpwcodeTargetsFull);$(PpwcodeTargetsModern)</PpwcodeTargetsExecutable>
+        <TargetFrameworks>$(PpwcodeTargetsExecutable);netstandard2.0</TargetFrameworks>
 
         <!-- Configurations -->
         <Configurations>Debug;Release</Configurations>
@@ -72,6 +75,15 @@ https://peopleware.github.io/net-ppwcode-docs/ppwcode-vernacular-contracts-i/cha
         <!-- use package lock files -->
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
         <RestoreLockedMode>true</RestoreLockedMode>
+
+        <!-- package validation -->
+        <!-- guard consistency across target frameworks and backwards compatibility of public api  -->
+        <EnablePackageValidation>true</EnablePackageValidation>
+        <PackageValidationBaselineVersion>1.6.0</PackageValidationBaselineVersion>
+
+        <!-- PolySharp -->
+        <!-- strictly guard the generated polyfills -->
+        <PolySharpIncludeGeneratedTypes>System.Diagnostics.CodeAnalysis.DoesNotReturnIfAttribute</PolySharpIncludeGeneratedTypes>
 
         <!-- to avoid automatically getting the reference assemblies -->
         <!-- note: the reference assemblies are added explicitly -->

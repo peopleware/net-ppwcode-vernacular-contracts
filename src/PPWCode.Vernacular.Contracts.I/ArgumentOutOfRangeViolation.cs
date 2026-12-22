@@ -9,38 +9,19 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 using System;
 using System.Runtime.CompilerServices;
 using System.Runtime.Serialization;
 
-using JetBrains.Annotations;
-#else
-using System.Diagnostics.CodeAnalysis;
-using System.Runtime.CompilerServices;
-#endif
-
 namespace PPWCode.Vernacular.Contracts.I;
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
 [Serializable]
-#endif
 public class ArgumentOutOfRangeViolation : PreConditionViolation
 {
     private const string ParameterNameKey = nameof(ParameterNameKey);
 
     public ArgumentOutOfRangeViolation(
-#if NETSTANDARD2_0 || NET462_OR_GREATER
-        [NotNull]
-#else
-        [DisallowNull]
-#endif
         string parameterName,
-#if NETSTANDARD2_0 || NET462_OR_GREATER
-        [NotNull]
-#else
-        [DisallowNull]
-#endif
         string message,
         [CallerFilePath] string filePath = "",
         [CallerMemberName] string memberName = "",
@@ -54,12 +35,13 @@ public class ArgumentOutOfRangeViolation : PreConditionViolation
         ParameterName = parameterName;
     }
 
-#if NETSTANDARD2_0 || NET462_OR_GREATER
+#if !NETSTANDARD2_0 && !NET462_OR_GREATER
+    [Obsolete(DiagnosticId = "SYSLIB0051")]
+#endif
     protected ArgumentOutOfRangeViolation(SerializationInfo info, StreamingContext context)
         : base(info, context)
     {
     }
-#endif
 
     public string? ParameterName
     {
