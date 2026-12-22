@@ -12,5 +12,6 @@ This file is translated into markdown and used for the release notes in the GitH
 
 * Use dotnet SDK `11.0.101`
 * Support .NET `11.0`
-* Use nullable static analysis attributes on full framework build through polyfills (`PolySharp`)
+* Use nullable static analysis attributes on .NET full framework and .NET standard builds through polyfills (`PolySharp`)
+* Support legacy binary serialization on modern .NET builds, but with an `Obsolete` annotation
 * Upgrade package dependencies
